@@ -1,0 +1,46 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  text-align: center;
+  background-color: #1e1e2e; /* Sleek dark background */
+  color: #cdd6f4; /* Soft off-white text */
+  margin: 0;
+  padding: 40px 20px;
+}
+
+body > p:first-of-type {
+  font-size: 32px;
+  font-weight: bold;
+  color: #89b4fa; /* Vibrant blue title */
+  margin-bottom: 25px;
+}
+
+button {
+  margin: 8px;
+  padding: 12px 26px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  border-radius: 50px; /* Fully rounded pill shape */
+  background-color: #313244;
+  color: #ffffff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #89b4fa; /* Highlights blue on hover */
+  color: #1e1e2e;
+  transform: translateY(-2px); /* Slight lift effect */
+}
+
+button:active {
+  transform: translateY(0); /* Press-down effect */
+}
+
+.js-result {
+  font-weight: bold;
+  font-size: 22px;
+  color: #a6e3a1; /* Mint green highlight for the result */
+  margin-top: 25px;
+}
